@@ -446,7 +446,7 @@ def init_db():
             ('contadorwo@gmail.com','contadorwo123','', 'Hasbleidy','3003911980','user'),
             ('massielvillegashernandez@gmail.com','massie123','', 'Massiel Villegas','3014418678','user'),
             ('rmochoa94@gmail.com','Rafael1','', 'Massiel Villegas','3014832147','user'),
-            ('Elizabethgarzongarcia@hotmail.com','eliza','', 'eliza','3014832147','user'),
+            ('Elizabethgarzongarcia@hotmail.com','eliza','', 'eliza','3014832141','user'),
             ('usuario@usuario','22','usuarios','SN','','user'),
         ]:
             if not db.execute("SELECT id FROM users WHERE email=?", (email,)).fetchone():
